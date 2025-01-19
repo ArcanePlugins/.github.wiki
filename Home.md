@@ -1,1 +1,1 @@
-N/A
+# Looking for support? Click [here](https://github.com/ArcanePlugins/.github/wiki/ArcanePlugins-Support)!
