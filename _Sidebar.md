@@ -1,1 +1,1 @@
- ****
+* [`SUPPORT`](https://github.com/ArcanePlugins/.github/wiki/ArcanePlugins-Support)
