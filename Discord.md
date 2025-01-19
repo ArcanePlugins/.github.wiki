@@ -16,7 +16,7 @@ ArcanePlugins Resource discussion and support is best conducted through:
 
 This is the **best** place to discuss and request help for resources by ArcanePlugins, lokka30, and stumper66/PenalBuffalo.
 
-When you join, you will be prompted on what plugins of ours you use. Please select accordingly, and read the rules. Some plugins have their own channels (like LevelledMobs), others you can just chat in the channel named after the publisher (i.e., `#other-lokka30-plugins` or `other-penalbuffalo-plugins`).
+**Once you join**, you will be prompted on what plugins of ours you use. Please select accordingly, and **read the rules**. Some plugins have their own channels (like LevelledMobs), others you can just chat in the channel named after the publisher (i.e., `#other-lokka30-plugins` or `other-penalbuffalo-plugins`).
 
 </div>
 
